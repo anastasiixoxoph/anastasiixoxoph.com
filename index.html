@@ -96,7 +96,7 @@
           </li>
         </ul>
         <p class="few-notes-pgh" style="text-align:center;">Travel in Calgary is included.<br>Travel fees may apply outside Calgary.</p>
-        <a class="book-now" href="mailto:anastasiixoxo.ph@gmail.com">Book now</a>
+        <button class="book-now" type="button" data-open-booking>Book now</button>
       </div>
     </section>
 
@@ -119,6 +119,62 @@
       </div>
     </section>
   </main>
+  <div class="modal" id="bookingModal" aria-hidden="true">
+  <div class="modal-content">
+    <span class="close" onclick="closeBooking()">&times;</span>
+    <h2>Book Your Session</h2>
+    <form id="bookingForm" action="https://formsubmit.co/anastasiixoxo.ph@gmail.com" method="POST">
+      <input type="hidden" name="_subject" value="New booking request">
+      <input type="hidden" name="_template" value="table">
+      <input type="hidden" name="_next" value="https://anastasiixoxoph.com/">
+      <input type="hidden" name="_captcha" value="false">
+      <input type="text" name="_honey" style="display:none">
+      <label for="name">Name:</label>
+      <input id="name" name="Name" type="text" required>
+      <label for="email">Email:</label>
+      <input id="email" name="email" type="email" required>
+      <label for="package">Package:</label>
+      <select id="package" name="Package" required>
+        <option value="Classic">Classic</option>
+        <option value="Signature">Signature</option>
+        <option value="Events">Events</option>
+      </select>
+      <label for="location">Preferred Location:</label>
+      <select id="location" name="Preferred Location" required>
+        <option value="Outdoor">Outdoor</option>
+        <option value="Studio">Studio</option>
+        <option value="Not sure yet">Not sure yet</option>
+      </select>
+      <label for="date">Preferred Date:</label>
+      <input id="date" name="Preferred Date" type="date" required>
+      <label for="time">Preferred Time:</label>
+      <select id="time" name="Preferred Time" required>
+        <option value="">Select time</option>
+        <option value="9:00 AM">9:00 AM</option>
+        <option value="10:00 AM">10:00 AM</option>
+        <option value="11:00 AM">11:00 AM</option>
+        <option value="12:00 PM">12:00 PM</option>
+        <option value="1:00 PM">1:00 PM</option>
+        <option value="2:00 PM">2:00 PM</option>
+        <option value="3:00 PM">3:00 PM</option>
+        <option value="4:00 PM">4:00 PM</option>
+        <option value="5:00 PM">5:00 PM</option>
+        <option value="6:00 PM">6:00 PM</option>
+      </select>
+      <button type="submit">Submit</button>
+    </form>
+  </div>
+</div>
+
+<script>
+  function openBooking() {
+    document.getElementById('bookingModal').classList.add('active');
+  }
+  function closeBooking() {
+    document.getElementById('bookingModal').classList.remove('active');
+  }
+  document.querySelector('[data-open-booking]').addEventListener('click', openBooking);
+</script>
 
   <script>
     let currentSlide = 0;
