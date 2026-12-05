@@ -281,7 +281,7 @@ body {
   height: 320px;
   border: 8px solid rgba(255, 255, 255, 0.55);
   border-radius: 50%;
-  object-fit: cover;
+  object-fit: cover;object-position: center 65%;
   margin: auto;
   box-shadow: var(--shadow);
 }
