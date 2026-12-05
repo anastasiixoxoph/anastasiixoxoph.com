@@ -400,10 +400,10 @@ body {
 }
 
 .session-rates-item {
-  display: grid;
-  grid-template-columns: minmax(280px, 500px) 1fr;
-  gap: 56px;
-  align-items: center;
+  display: flex;
+flex-direction: column;
+gap: 18px;
+align-items: center; text-align: center; width: 100%; max-width: 620px; margin: 0 auto;
   padding: 28px;
   border: 1px solid rgba(58, 46, 38, 0.1);
   border-radius: 20px;
