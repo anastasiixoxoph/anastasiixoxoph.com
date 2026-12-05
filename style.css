@@ -826,7 +826,7 @@ body {
   }
 
   .hamburger {
-    display: flex;
+    display: flex; margin-left: auto; background: transparent; border: 0; padding: 8px;
     flex-direction: column;
     justify-content: center;
     gap: 5px;
