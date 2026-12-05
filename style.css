@@ -197,7 +197,7 @@ body {
 }
 
 .hero-pgh {
-  font-size: clamp(1.15rem, 2.4vw, 1.7rem);
+  font-size: clamp(1.15rem, 2.4vw, 1.7rem);font-style: italic;
   color: #f7f1e6;
   line-height: 1.55;
   text-align: center;
