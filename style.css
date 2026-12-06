@@ -559,7 +559,7 @@ align-items: center; text-align: center; width: 100%; max-width: 620px; margin: 
 }
 
 #bookingForm input,
-#bookingForm select {
+#bookingForm select, #bookingForm textarea {
   font-family: var(--font-ui);
   font-size: 16px;
   color: var(--text);
@@ -571,7 +571,7 @@ align-items: center; text-align: center; width: 100%; max-width: 620px; margin: 
 }
 
 #bookingForm input:focus,
-#bookingForm select:focus {
+#bookingForm select:focus, #bookingForm textarea:focus {
   outline: none;
   border-color: var(--green);
   box-shadow: 0 0 0 3px rgba(23, 58, 46, 0.14);
