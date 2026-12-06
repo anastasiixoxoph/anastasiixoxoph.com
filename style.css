@@ -983,3 +983,11 @@ align-items: center; text-align: center; width: 100%; max-width: 620px; margin: 
     text-align: left;
   }
 }
+.reviews { background-color: var(--green); padding: 88px 24px; }
+.reviews-title { font-size: clamp(2rem, 4vw, 3.1rem); font-weight: 500; line-height: 1.08; text-align: center; color: var(--cream); margin-bottom: 44px; }
+.reviews-title::after { content: ""; display: block; width: 58px; height: 2px; margin: 18px auto 0; border-radius: 999px; background-color: var(--clay); }
+.reviews-list { display: grid; grid-template-columns: repeat(3, 1fr); gap: 44px; max-width: 1040px; margin: 0 auto; }
+.review-card { margin: 0; text-align: center; color: var(--cream); }
+.review-card::before { content: "“"; display: block; color: var(--clay); font-size: 72px; line-height: 0.55; margin-bottom: 24px; }
+.review-card p { font-size: 1.25rem; line-height: 1.6; }
+@media (max-width: 767px) { .reviews { padding: 64px 20px; } .reviews-list { grid-template-columns: 1fr; gap: 36px; } }
