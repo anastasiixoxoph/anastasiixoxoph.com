@@ -277,7 +277,7 @@ body {
 }
 
 .about-me-pic {
-  width: 300px; flex-shrink: 0;
+  width: 300px;flex-shrink: 0;
   height: 300px;
   border: 8px solid rgba(255, 255, 255, 0.55);
   border-radius: 50%;
