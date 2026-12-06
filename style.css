@@ -312,7 +312,7 @@ body {
 
 .carousel-wrapper {
   position: relative;
-  max-width: 980px;
+  max-width: 760px;
   margin: 20px auto;
 }
 
@@ -327,9 +327,9 @@ body {
 
 .carousel-item {
   flex: 0 0 100%;
-  height: min(74vh, 760px);
+  height: min(82vh, 900px);
   min-height: 520px;
-  object-fit: cover;
+  object-fit: contain; background-color: var(--cream);
   border-radius: 18px;
   box-shadow: var(--shadow);
 }
