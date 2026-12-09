@@ -991,3 +991,4 @@ align-items: center; text-align: center; width: 100%; max-width: 620px; margin: 
 .review-card::before { content: "“"; display: block; color: var(--clay); font-size: 72px; line-height: 0.55; margin-bottom: 24px; }
 .review-card p { font-size: 1.25rem; line-height: 1.6; }
 @media (max-width: 767px) { .reviews { padding: 64px 20px; } .reviews-list { grid-template-columns: 1fr; gap: 36px; } }
+@media (max-width: 767px) { .modal { align-items: flex-start; padding: 76px 12px 12px; overflow-y: auto; } .modal-content { padding: 18px 18px 16px; max-height: calc(100dvh - 88px); overflow-y: auto; } .modal-content h2 { font-size: 22px; margin-bottom: 12px; } #bookingForm { gap: 7px; } #bookingForm label { font-size: 11px; } #bookingForm input, #bookingForm select, #bookingForm textarea { padding: 9px 11px; } #bookingForm textarea { height: 64px; } #bookingForm button { margin-top: 8px; padding: 12px; } }
