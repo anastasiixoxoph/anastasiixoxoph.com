@@ -195,9 +195,9 @@
     document.getElementById('bookingModal').classList.add('active');
   }
   function closeBooking() {
-    document.querySelectorAll('[data-open-booking]').forEach(el => el.addEventListener('click', openBooking)); document.querySelectorAll('[data-scroll-booking]').forEach(el => el.addEventListener('click', () => document.querySelector('.book-now').scrollIntoView({ behavior: 'smooth', block: 'center' })));
+  document.getElementById('bookingModal').classList.remove('active');
   }
-  document.querySelector('[data-open-booking]').addEventListener('click', openBooking);
+  document.querySelector('[data-open-booking]').addEventListener('click', openBooking);document.querySelectorAll('[data-scroll-booking]').forEach(el => el.addEventListener('click', () => document.querySelector('.book-now').scrollIntoView({ behavior: 'smooth', block: 'center' })));
   const menuButton = document.querySelector('.hamburger');
 const menu = document.querySelector('.menu');
 menuButton.addEventListener('click', () => {
