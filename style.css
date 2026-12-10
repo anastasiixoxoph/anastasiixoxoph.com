@@ -307,7 +307,7 @@ body {
 .portfolio {
   margin-top: 0;
   padding: 88px 24px;
-  background: linear-gradient(180deg, #efe3d2 0%, var(--cream) 100%);
+  background: linear-gradient(180deg, #f7f7f2 0%, var(--cream) 100%);
 }
 
 .carousel-wrapper {
@@ -627,7 +627,7 @@ align-items: center; text-align: center; width: 100%; max-width: 620px; margin: 
 
 .few-notes {
   padding: 88px 24px;
-  background-color: #efe3d2;
+  background-color:#f7f7f2;
 }
 
 .few-notes .container {
