@@ -439,7 +439,7 @@ align-items: center; text-align: center; width: 100%; max-width: 620px; margin: 
   gap: 4px;
   font-size: 17px;
   line-height: 1.45;
-  color: var(--muted); align-items: flex-start; text-align: left; width: fit-content; margin: 0 auto;
+  width: 100%; max-width: 420px;
 }
 
 .session-rates-item-pgh span::before {
