@@ -442,7 +442,7 @@ align-items: center; text-align: center; width: 100%; max-width: 620px; margin: 
   width: 100%; max-width: 420px;
 }
 
-.session-rates-item-pgh span::before {
+.session-rates-item-pgh::before {
   content: "• ";
   color: var(--clay);
   font-weight: 700;
