@@ -126,8 +126,8 @@ body {
 }
 
 .page-logo {
-  display: block;
-  width: 34px;
+  display: flex; align-items: center;
+  width: auto;
   height: 34px;
   margin: 0;
   filter: invert(96%) sepia(0%) saturate(0%) brightness(100%) contrast(100%);
