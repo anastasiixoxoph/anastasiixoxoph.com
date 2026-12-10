@@ -435,7 +435,7 @@ align-items: center; text-align: center; width: 100%; max-width: 620px; margin: 
 
 .session-rates-item-pgh {
   display: flex;
-  flex-direction: column;
+  flex-direction:row; align-items:baseline;
   gap: 4px;
   font-size: 17px;
   line-height: 1.45;
