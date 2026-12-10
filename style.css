@@ -997,4 +997,4 @@ align-items: center; text-align: center; width: 100%; max-width: 620px; margin: 
 .review-card p { font-style:italic; }
 @media (max-width: 767px) { .reviews { padding: 64px 20px; } .reviews-title { margin-bottom: 36px; } .reviews-list { gap: 36px; } .review-card::before { font-size: 48px; margin-bottom: 12px; } .review-card p { font-size: 1.1rem; line-height: 1.5; } }
 .session-rates-item { gap: 10px; } .session-rates-item-price { margin-bottom: 8px; } .session-rates-item-pgh { gap: 4px; line-height: 1.45; }
-.session-rates-item-pgh { align-items: flex-start; text-align: left; width: fit-content; margin: 0 auto; }
+.session-rates-item-pgh { align-items: flex-start; text-align: left; width: 100%; max-width: 420px; margin: 0 auto; }
